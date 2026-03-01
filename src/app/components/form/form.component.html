@@ -1,0 +1,69 @@
+<section class="mx-auto max-w-6xl px-6 pt-16" id="form">
+  <h2 class="text-4xl font-bold text-slate-800 md:text-5xl">Contact Form</h2>
+  <div class="mt-4 border-b border-slate-300"></div>
+
+  <div class="mx-auto mt-8 flex max-w-3xl flex-col overflow-hidden rounded-xl bg-white shadow">
+    <form class="flex flex-col gap-6 p-8" (ngSubmit)="submitForm()">
+      <div>
+        <label class="block text-2xl font-semibold text-slate-800 md:text-4xl" for="name">Name</label>
+        <input
+          class="mt-2 w-full rounded-md border border-slate-300 px-4 py-3 text-lg focus:border-blue-500 focus:outline-none md:text-2xl"
+          id="name"
+          name="name"
+          type="text"
+          [(ngModel)]="name"
+          required
+        />
+      </div>
+
+      <div>
+        <label class="block text-2xl font-semibold text-slate-800 md:text-4xl" for="email">Email</label>
+        <input
+          class="mt-2 w-full rounded-md border border-slate-300 px-4 py-3 text-lg focus:border-blue-500 focus:outline-none md:text-2xl"
+          id="email"
+          name="email"
+          type="email"
+          [(ngModel)]="email"
+          required
+        />
+      </div>
+
+      <div>
+        <label class="block text-2xl font-semibold text-slate-800 md:text-4xl" for="inquiryType">Selector</label>
+        <select
+          class="mt-2 w-full rounded-md border border-slate-300 bg-white px-4 py-3 text-lg focus:border-blue-500 focus:outline-none md:text-2xl"
+          id="inquiryType"
+          name="inquiryType"
+          [(ngModel)]="inquiryType"
+        >
+          <option>General Inquiry</option>
+          <option>Support</option>
+          <option>Feedback</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="block text-2xl font-semibold text-slate-800 md:text-4xl" for="message">Message</label>
+        <textarea
+          class="mt-2 min-h-36 w-full rounded-md border border-slate-300 px-4 py-3 text-lg focus:border-blue-500 focus:outline-none md:text-2xl"
+          id="message"
+          name="message"
+          [(ngModel)]="message"
+          placeholder="Enter your message"
+          required
+        ></textarea>
+      </div>
+
+      <button
+        class="rounded-md bg-blue-700 px-7 py-3 text-xl text-white hover:bg-blue-800 md:text-3xl"
+        type="submit"
+      >
+        Submit
+      </button>
+    </form>
+
+    <p *ngIf="submitted" class="bg-emerald-50 px-8 py-5 text-xl text-emerald-800 md:text-3xl">
+      Form submitted successfully!
+    </p>
+  </div>
+</section>

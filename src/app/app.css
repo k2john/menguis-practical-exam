@@ -1,0 +1,62 @@
+
+
+:focus-visible {
+  outline: 2px solid rgb(96, 165, 250);
+  outline-offset: 2px;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  transition: color 0.3s, background-color 0.3s;
+}
+
+
+* {
+  transition: color 0.3s;
+}
+
+
+::-webkit-scrollbar {
+  width: 0.5rem;
+  height: 0.5rem;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(243, 244, 246);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(156, 163, 175);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(107, 114, 128);
+}
+
+@media (prefers-color-scheme: dark) {
+  ::-webkit-scrollbar-track {
+    background: rgb(31, 41, 55);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgb(75, 85, 99);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgb(107, 114, 128);
+  }
+}
+
+.site-footer {
+  margin-top: 4rem;
+  background: linear-gradient(180deg, #2f3b50 0%, #1e2634 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 1rem;
+}
